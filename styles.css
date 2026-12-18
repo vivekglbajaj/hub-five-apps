@@ -1,0 +1,31 @@
+:root{--bg:#f6f6f3;--s:#fff;--sunk:#eceae4;--ink:#1c1b19;--ink2:#605d56;--line:#dedbd3;--us:#0b5cad;--us-bg:#e4eefa;--cl:#9a5b00;--cl-bg:#fbefd9;--late:#b42318;--late-bg:#fdecea;--ok:#2f6b3c;--ok-bg:#e5f3e8;--sp1:4px;--sp2:8px;--sp3:12px;--sp4:16px;--sp5:24px;--r:8px;color-scheme:light}
+@media(prefers-color-scheme:dark){:root{--bg:#141413;--s:#1d1c1a;--sunk:#262522;--ink:#f0eee8;--ink2:#a8a498;--line:#34322e;--us:#8ec1f5;--us-bg:#16293d;--cl:#f0b95c;--cl-bg:#3a2a0e;--late:#ff8f84;--late-bg:#3a1b18;--ok:#9fd0a8;--ok-bg:#16301c;color-scheme:dark}}
+*{box-sizing:border-box}body{margin:0;display:flex;min-height:100vh;background:var(--bg);color:var(--ink);font:400 14px/1.45 Inter,system-ui,sans-serif}
+:focus-visible{outline:2px solid var(--us);outline-offset:2px}
+.side{width:230px;flex:none;background:var(--s);border-right:1px solid var(--line);padding:var(--sp4);position:sticky;top:0;height:100vh;overflow:auto}
+.logo{font:600 18px Newsreader,Georgia,serif;margin-bottom:var(--sp4)}
+.side label{display:block;color:var(--ink2);font-size:12px;margin:var(--sp4) 0 var(--sp1)}
+.nav a{display:block;padding:8px var(--sp3);border-radius:6px;color:var(--ink);text-decoration:none}
+.nav a:hover,.nav a.on{background:var(--sunk)}.nav a.on{font-weight:600}
+details summary{cursor:pointer;color:var(--ink2);padding:8px var(--sp3)}
+main{flex:1;min-width:0;max-width:1000px;padding:var(--sp5)}
+h1{font:500 28px/1.2 Newsreader,Georgia,serif;margin:0 0 var(--sp1)}h2{font-size:16px;margin:0 0 var(--sp3)}
+.sub{color:var(--ink2);margin:0 0 var(--sp5)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:var(--sp4)}.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:var(--sp3)}
+.card{background:var(--s);border:1px solid var(--line);border-radius:var(--r);padding:var(--sp4)}
+.card.us{border-top:4px solid var(--us)}.card.cl{border-top:4px solid var(--cl)}
+.card h2 span{color:var(--ink2);font-weight:400}
+.quote{font:500 20px/1.35 Newsreader,Georgia,serif;margin:var(--sp2) 0}
+.row{display:grid;grid-template-columns:1fr auto;gap:2px var(--sp3);padding:var(--sp3) 0;border-top:1px solid var(--line);align-items:center;text-decoration:none;color:inherit}
+.row:first-of-type{border-top:0}.row small{color:var(--ink2)}
+.tag{display:inline-block;padding:2px var(--sp2);border-radius:99px;font-size:12px;font-weight:600;background:var(--sunk);color:var(--ink2);white-space:nowrap}
+.tag.us{background:var(--us-bg);color:var(--us)}.tag.cl{background:var(--cl-bg);color:var(--cl)}.tag.late{background:var(--late-bg);color:var(--late)}.tag.ok{background:var(--ok-bg);color:var(--ok)}
+.btn{font:inherit;padding:8px var(--sp4);border-radius:6px;border:1px solid var(--line);background:var(--s);color:var(--ink);cursor:pointer;text-decoration:none;display:inline-block}
+.btn.pri{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+input,select{font:inherit;padding:8px var(--sp3);border:1px solid var(--line);border-radius:6px;background:var(--s);color:var(--ink);width:100%;min-height:36px}
+.tabs{display:flex;gap:var(--sp1);border-bottom:1px solid var(--line);margin-bottom:var(--sp3)}.tabs button{font:inherit;background:none;border:0;padding:8px var(--sp3);color:var(--ink2);cursor:pointer;border-bottom:2px solid transparent}.tabs button[aria-selected=true]{color:var(--ink);border-color:var(--ink);font-weight:600}
+.alert{padding:var(--sp3) var(--sp4);border-radius:var(--r);background:var(--late-bg);color:var(--late);margin-bottom:var(--sp4);font-weight:500}
+.empty{text-align:center;padding:var(--sp5);border:1px dashed var(--line);border-radius:var(--r);color:var(--ink2)}.empty h2{color:var(--ink)}
+.sw{display:flex;gap:var(--sp2);flex-wrap:wrap}.sw i{width:64px;height:40px;border-radius:6px;border:1px solid var(--line);display:block}
+.stack{display:flex;flex-direction:column;gap:var(--sp3)}
+@media(max-width:800px){body{flex-direction:column}.side{width:100%;height:auto;position:static;padding:var(--sp3)}.nav{display:flex;overflow-x:auto;gap:var(--sp1)}.nav a{white-space:nowrap}main{padding:var(--sp4)}.grid2{grid-template-columns:1fr}.logo{display:none}}
